@@ -2,38 +2,38 @@
   "br": [
     {
       "simbolo": "PETR4",
-      "preco": 41.78,
-      "variacao": 0.94
+      "preco": 42.25,
+      "variacao": 1.12
     },
     {
       "simbolo": "VALE3",
-      "preco": 58.4,
-      "variacao": 1.13
+      "preco": 58.17,
+      "variacao": -0.39
     },
     {
       "simbolo": "ITUB4",
-      "preco": 40.81,
-      "variacao": 0.39
+      "preco": 40.03,
+      "variacao": -1.91
     },
     {
       "simbolo": "BBDC4",
-      "preco": 14.34,
-      "variacao": -1.44
+      "preco": 14.07,
+      "variacao": -1.88
     },
     {
       "simbolo": "ABEV3",
-      "preco": 16.24,
-      "variacao": 1.69
+      "preco": 16.26,
+      "variacao": 0.12
     },
     {
       "simbolo": "B3SA3",
-      "preco": 15.56,
-      "variacao": -2.26
+      "preco": 15.6,
+      "variacao": 0.26
     },
     {
       "simbolo": "IBOVESPA",
-      "preco": 170284.48,
-      "variacao": -0.25
+      "preco": 169888.98,
+      "variacao": -0.23
     }
   ],
   "eua": [
@@ -68,5 +68,5 @@
       "variacao": -3.32188
     }
   ],
-  "atualizado_em": "2026-12-07T03:09:45.551297+00:00"
+  "atualizado_em": "2026-12-07T14:01:38.895202+00:00"
 }
