@@ -2,71 +2,71 @@
   "br": [
     {
       "simbolo": "PETR4",
-      "preco": 42.25,
-      "variacao": 1.12
+      "preco": 42.18,
+      "variacao": 0.96
     },
     {
       "simbolo": "VALE3",
-      "preco": 58.17,
-      "variacao": -0.39
+      "preco": 58.31,
+      "variacao": -0.15
     },
     {
       "simbolo": "ITUB4",
-      "preco": 40.03,
-      "variacao": -1.91
+      "preco": 39.79,
+      "variacao": -2.5
     },
     {
       "simbolo": "BBDC4",
-      "preco": 14.07,
-      "variacao": -1.88
+      "preco": 14.05,
+      "variacao": -2.02
     },
     {
       "simbolo": "ABEV3",
-      "preco": 16.26,
-      "variacao": 0.12
+      "preco": 16.24,
+      "variacao": 0
     },
     {
       "simbolo": "B3SA3",
-      "preco": 15.6,
-      "variacao": 0.26
+      "preco": 15.57,
+      "variacao": 0.06
     },
     {
       "simbolo": "IBOVESPA",
-      "preco": 169888.98,
-      "variacao": -0.23
+      "preco": 168866.78,
+      "variacao": -0.83
     }
   ],
   "eua": [
     {
       "simbolo": "AAPL",
-      "preco": 345.87,
-      "variacao": -0.28254605
+      "preco": 349.45999,
+      "variacao": 1.037961
     },
     {
       "simbolo": "MSFT",
-      "preco": 450.0,
-      "variacao": -3.66295
+      "preco": 458.57001,
+      "variacao": 1.90445
     },
     {
       "simbolo": "GOOGL",
-      "preco": 285.39001,
-      "variacao": -2.16653
+      "preco": 287.75,
+      "variacao": 0.8269334
     },
     {
       "simbolo": "AMZN",
-      "preco": 254.52,
-      "variacao": -1.64618
+      "preco": 255.25999,
+      "variacao": 0.29073952
     },
     {
       "simbolo": "NVDA",
-      "preco": 138.81,
-      "variacao": -7.81033
+      "preco": 130.87,
+      "variacao": -5.72005
     },
     {
       "simbolo": "TSLA",
-      "preco": 410.64999,
-      "variacao": -3.32188
+      "preco": 368.12,
+      "variacao": -10.35675
     }
   ],
-  "atualizado_em": "2026-12-07T14:01:38.895202+00:00"
+  "atualizado_em": "2026-12-08T03:43:08.172274+00:00"
 }
