@@ -39,34 +39,34 @@
   "eua": [
     {
       "simbolo": "AAPL",
-      "preco": 341.91,
-      "variacao": 1.22868
+      "preco": 342.01001,
+      "variacao": 1.25829
     },
     {
       "simbolo": "MSFT",
-      "preco": 458.82001,
-      "variacao": 1.47518
+      "preco": 458.76001,
+      "variacao": 1.46191
     },
     {
       "simbolo": "GOOGL",
-      "preco": 290.10999,
-      "variacao": 2.69744
+      "preco": 290.16,
+      "variacao": 2.71515
     },
     {
       "simbolo": "AMZN",
-      "preco": 269.495,
-      "variacao": 1.93471
+      "preco": 269.62,
+      "variacao": 1.98199
     },
     {
       "simbolo": "NVDA",
-      "preco": 141.47501,
-      "variacao": 0.18057278
+      "preco": 141.44,
+      "variacao": 0.15578616
     },
     {
       "simbolo": "TSLA",
-      "preco": 391.39999,
-      "variacao": -0.49068028
+      "preco": 391.54001,
+      "variacao": -0.45508303
     }
   ],
-  "atualizado_em": "2026-12-21T21:33:37.805901+00:00"
+  "atualizado_em": "2026-12-22T03:09:23.041270+00:00"
 }
